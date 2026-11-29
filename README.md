@@ -203,6 +203,7 @@ Please review [our security policy](https://github.com/akaunting/laravel-money/s
 ## Credits
 
 - [Denis Duliçi](https://github.com/denisdulici)
+- [Cüneyt Şentürk](https://github.com/cuneytsenturk)
 - [All Contributors](../../contributors)
 
 ## License
