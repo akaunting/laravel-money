@@ -764,7 +764,7 @@ return [
             'name'                => 'Jordanian Dinar',
             'code'                => 400,
             'precision'           => 3,
-            'subunit'             => 100,
+            'subunit'             => 1000,
             'symbol'              => 'د.ا',
             'symbol_first'        => true,
             'decimal_mark'        => '.',
