@@ -133,6 +133,15 @@ class MoneyTest extends TestCase
         $this->assertNotEmpty($m->jsonSerialize());
     }
 
+    public function testJordanianDinarHasThousandSubunits()
+    {
+        $m = new Money(1500, new Currency('JOD'));
+
+        $this->assertEquals(1.5, $m->getValue());
+        $this->assertEquals(1500, (new Money(1.5, new Currency('JOD'), true))->getAmount());
+        $this->assertSame('1.500', $m->formatSimple());
+    }
+
     public function testGettingRoundedAmount()
     {
         $money = Money::USD(1000.213);
